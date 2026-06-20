@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VendorHub</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            Vendor<span>Hub</span>
+
+        </div>
+
+        <nav>
+
+            <ul class="nav-links">
+
+                <li><a href="#">Home</a></li>
+
+                <li><a href="#services">Services</a></li>
+
+                <li><a href="#workflow">Workflow</a></li>
+
+                <li><a href="#bookings">Bookings</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+                <button class="btn-outline"><li><a href="login.html">Login</a></li></button>
+
+                <button class="btn-outline"><li><a href="signup.html">Signup</a></li></button>
+
+            </ul>
+
+        </nav>
+
+
+    </header>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h1>Find Trusted Local Vendors Near You</h1>
+
+            <p>
+
+                Book electricians, painters, plumbers and more
+                with VendorHub in just one click.
+
+            </p>
+
+            <button class="btn-primary">
+
+                Book Now
+
+            </button>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="image2.jpeg" alt="Worker">
+
+        </div>
+
+    </section>
+
+    <!-- Services -->
+
+    <section class="services" id="services">
+
+        <h2>Featured Vendors</h2>
+
+        <div class="service-grid">
+
+            <div class="card">
+
+                <h3>Electrician</h3>
+
+                <p>Professional home electrical services.</p>
+
+                <button>Book Now</button>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Painter</h3>
+
+                <p>Interior and exterior painting experts.</p>
+
+                <button>Book Now</button>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Plumber</h3>
+
+                <p>Quick plumbing repair and installation.</p>
+
+                <button>Book Now</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Workflow -->
+
+    <section class="workflow" id="workflow">
+
+        <h2>How VendorHub Works</h2>
+
+        <div class="workflow-box">
+
+            <div>
+
+                <h3>1. Search Vendors</h3>
+
+                <p>Find local service providers near your city.</p>
+
+            </div>
+
+            <div>
+
+                <h3>2. Book Service</h3>
+
+                <p>Choose vendor and confirm booking instantly.</p>
+
+            </div>
+
+            <div>
+
+                <h3>3. Get Service</h3>
+
+                <p>Vendor reaches your location and completes work.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Booking Details -->
+
+    <section class="booking-section" id="bookings">
+
+        <h2>Booking Details</h2>
+
+        <table id="bookingTable">
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>Customer</th>
+
+                    <th>Phone number</th>
+
+                    <th>Vendor</th>
+
+                    <th>Date</th>
+
+                    <th>Details</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+    <!-- Booking Form Modal -->
+
+<div class="booking-modal" id="bookingModal">
+
+    <div class="booking-form">
+
+        <span class="close-btn" onclick="closeForm()">
+
+            &times;
+
+        </span>
+
+        <h2>Book Vendor</h2>
+
+        <form id="bookingForm">
+
+            <input
+            type="text"
+            id="customer_name"
+            placeholder="Enter Your Name"
+            required>
+
+            <input
+            type="text"
+            id="phone"
+            placeholder="Enter Phone Number"
+            required>
+
+            <input
+            type="date"
+            id="booking_date"
+            required>
+
+            <textarea
+            id="details"
+            placeholder="Service Details"
+            required>
+
+            </textarea>
+
+            <input
+            type="hidden"
+            id="vendor_name">
+
+            <button type="submit">
+
+                Confirm Booking
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+    <!-- Footer -->
+
+    <footer id="contact">
+
+        <h2>VendorHub</h2>
+
+        <p>
+
+            Your trusted local vendor booking platform.
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
